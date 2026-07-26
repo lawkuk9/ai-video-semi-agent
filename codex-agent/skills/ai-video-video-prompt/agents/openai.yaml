@@ -1,0 +1,7 @@
+interface:
+  display_name: "视频生成"
+  short_description: "依据镜头、分镜图和视觉资产生成可执行且连续一致的视频提示词"
+  default_prompt: "使用 $ai-video-video-prompt 生成当前镜头或片段的视频 Prompt。"
+
+policy:
+  allow_implicit_invocation: false

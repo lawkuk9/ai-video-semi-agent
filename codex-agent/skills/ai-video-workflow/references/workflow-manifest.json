@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0",
+  "workflowVersion": "0.1.0",
+  "packageName": "ai-video-semi-agent",
+  "orchestrator": "ai-video-workflow",
+  "projectRootDefault": "LOCAL_CONFIG_OR_USER_DOCUMENTS\\AI视频项目",
+  "skills": [
+    {
+      "name": "ai-video-workflow",
+      "displayName": "导演",
+      "kind": "orchestrator",
+      "domain": "orchestration",
+      "sourceRules": [
+        "00_总工作准则_v1.0.md",
+        "AI视频创作工作流_v5.md",
+        "09_具体Project启动模板.md",
+        "母版Project使用说明.md",
+        "母版Project后期转化Agent备忘录.md",
+        "母版Project自身Project_instructions.md",
+        "Codex半自动Agent架构决策记录.md"
+      ]
+    },
+    {
+      "name": "ai-video-creative",
+      "displayName": "策划师",
+      "kind": "production",
+      "domain": "creative",
+      "sourceRules": ["01_创意开发规则.md"],
+      "outputDirectory": "01_创意"
+    },
+    {
+      "name": "ai-video-script",
+      "displayName": "编剧",
+      "kind": "production",
+      "domain": "script",
+      "sourceRules": ["02_剧本规则.md"],
+      "outputDirectory": "02_剧本"
+    },
+    {
+      "name": "ai-video-shot-plan",
+      "displayName": "脚本师",
+      "kind": "production",
+      "domain": "shot-plan",
+      "sourceRules": ["03_分镜头脚本规则.md"],
+      "outputDirectory": "03_分镜头脚本"
+    },
+    {
+      "name": "ai-video-asset-plan",
+      "displayName": "资产师",
+      "kind": "production",
+      "domain": "asset-plan",
+      "sourceRules": ["04_资产规划与设定规则.md"],
+      "outputDirectory": "04_资产规划"
+    },
+    {
+      "name": "ai-video-asset-prompt",
+      "displayName": "资产生成",
+      "kind": "production",
+      "domain": "asset-prompt",
+      "sourceRules": ["05_视觉资产Prompt规则.md"],
+      "outputDirectory": "05_视觉资产Prompt"
+    },
+    {
+      "name": "ai-video-storyboard-prompt",
+      "displayName": "分镜生成",
+      "kind": "production",
+      "domain": "storyboard-prompt",
+      "sourceRules": ["06_分镜图Prompt规则.md"],
+      "outputDirectory": "06_分镜图Prompt"
+    },
+    {
+      "name": "ai-video-video-prompt",
+      "displayName": "视频生成",
+      "kind": "production",
+      "domain": "video-prompt",
+      "sourceRules": ["07_视频Prompt规则.md"],
+      "outputDirectory": "07_视频Prompt"
+    },
+    {
+      "name": "ai-video-publish",
+      "displayName": "运营",
+      "kind": "production",
+      "domain": "publish",
+      "sourceRules": ["08_发布准备规则.md"],
+      "outputDirectory": "08_发布"
+    },
+    {
+      "name": "ai-video-learning-capture",
+      "displayName": "复盘师",
+      "kind": "governance",
+      "domain": "learning-capture",
+      "sourceRules": ["98_阶段复盘经验采集规则.md"],
+      "outputDirectory": "98_阶段复盘"
+    },
+    {
+      "name": "ai-video-master-governance",
+      "displayName": "维护员",
+      "kind": "governance",
+      "domain": "master-governance",
+      "sourceRules": [
+        "10_项目复盘与母版更新规则.md",
+        "99_母版更新日志.md",
+        "Codex半自动Agent架构决策记录.md"
+      ]
+    }
+  ],
+  "developmentOrder": [
+    "creative",
+    "script",
+    "shot-plan",
+    "asset-plan"
+  ],
+  "productionLoop": [
+    "asset-prompt",
+    "storyboard-prompt",
+    "video-prompt"
+  ],
+  "stateStatuses": [
+    "not_started",
+    "drafting",
+    "in_review",
+    "locked",
+    "needs_revision",
+    "blocked",
+    "complete"
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "维护员"
+  short_description: "审核候选经验、维护母版规则并管理工作流版本发布与项目迁移"
+  default_prompt: "使用 $ai-video-master-governance 审核候选经验并维护母版工作流。"
+
+policy:
+  allow_implicit_invocation: false

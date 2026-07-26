@@ -1,0 +1,7 @@
+interface:
+  display_name: "分镜生成"
+  short_description: "依据镜头规划与资产设定生成连续一致且可执行的分镜图提示词"
+  default_prompt: "使用 $ai-video-storyboard-prompt 生成当前镜头的分镜图 Prompt。"
+
+policy:
+  allow_implicit_invocation: false

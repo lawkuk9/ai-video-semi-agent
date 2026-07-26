@@ -1,0 +1,7 @@
+interface:
+  display_name: "导演"
+  short_description: "初始化 AI 视频项目、诊断工作状态并准确路由到对应阶段 Skill"
+  default_prompt: "使用 $ai-video-workflow 初始化或继续当前 AI 视频项目，并告诉我下一步。"
+
+policy:
+  allow_implicit_invocation: false

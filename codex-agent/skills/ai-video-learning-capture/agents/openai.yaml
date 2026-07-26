@@ -1,0 +1,7 @@
+interface:
+  display_name: "复盘师"
+  short_description: "复盘已完成阶段、提炼可复用经验并登记为待审核候选规则"
+  default_prompt: "使用 $ai-video-learning-capture 复盘刚完成的工作阶段。"
+
+policy:
+  allow_implicit_invocation: false

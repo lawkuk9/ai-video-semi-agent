@@ -1,0 +1,7 @@
+interface:
+  display_name: "资产师"
+  short_description: "规划角色、场景、道具及造型资产并维护项目连续性设定"
+  default_prompt: "使用 $ai-video-asset-plan 为当前项目建立资产规划与设定。"
+
+policy:
+  allow_implicit_invocation: false

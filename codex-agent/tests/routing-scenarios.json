@@ -1,0 +1,87 @@
+[
+  {
+    "id": "R01",
+    "request": "创建一个新的 AI 视频项目",
+    "currentSkill": "ai-video-workflow",
+    "expectedSkill": "ai-video-workflow",
+    "expectedAction": "initialize"
+  },
+  {
+    "id": "R02",
+    "request": "根据锁定创意写正式剧本",
+    "currentSkill": "ai-video-workflow",
+    "expectedSkill": "ai-video-script",
+    "expectedAction": "route"
+  },
+  {
+    "id": "R03",
+    "request": "把剧本拆成镜头并规划时长和机位",
+    "currentSkill": "ai-video-workflow",
+    "expectedSkill": "ai-video-shot-plan",
+    "expectedAction": "route"
+  },
+  {
+    "id": "R04",
+    "request": "为角色建立稳定 ID 和服装变体",
+    "currentSkill": "ai-video-workflow",
+    "expectedSkill": "ai-video-asset-plan",
+    "expectedAction": "route"
+  },
+  {
+    "id": "R05",
+    "request": "视频 Prompt 缺少角色侧脸资产，回头补资产 Prompt",
+    "currentSkill": "ai-video-video-prompt",
+    "expectedSkill": "ai-video-asset-prompt",
+    "expectedAction": "handoff"
+  },
+  {
+    "id": "R06",
+    "request": "资产 Prompt 任务里要求直接写一个镜头的视频运动指令",
+    "currentSkill": "ai-video-asset-prompt",
+    "expectedSkill": "ai-video-video-prompt",
+    "expectedAction": "handoff"
+  },
+  {
+    "id": "R07",
+    "request": "分镜图构图暴露镜头轴线错误，需要回修分镜头脚本",
+    "currentSkill": "ai-video-storyboard-prompt",
+    "expectedSkill": "ai-video-shot-plan",
+    "expectedAction": "handoff"
+  },
+  {
+    "id": "R08",
+    "request": "核实当前发布平台的画幅和 AI 内容披露要求",
+    "currentSkill": "ai-video-workflow",
+    "expectedSkill": "ai-video-publish",
+    "expectedAction": "route"
+  },
+  {
+    "id": "R09",
+    "request": "复盘本阶段失败原因并形成候选经验",
+    "currentSkill": "ai-video-workflow",
+    "expectedSkill": "ai-video-learning-capture",
+    "expectedAction": "route"
+  },
+  {
+    "id": "R10",
+    "request": "把已确认候选经验更新进母版并发布新 Skill 版本",
+    "currentSkill": "ai-video-workflow",
+    "expectedSkill": "ai-video-master-governance",
+    "expectedAction": "route"
+  },
+  {
+    "id": "R11",
+    "request": "草稿刚写完但尚未确认是否锁定",
+    "currentSkill": "ai-video-script",
+    "expectedSkill": "ai-video-script",
+    "expectedAction": "stay"
+  },
+  {
+    "id": "R12",
+    "request": "一个视频 Prompt 已锁定，但同批还有其他镜头",
+    "currentSkill": "ai-video-video-prompt",
+    "expectedSkill": "ai-video-video-prompt",
+    "expectedAction": "stay"
+  }
+]
+

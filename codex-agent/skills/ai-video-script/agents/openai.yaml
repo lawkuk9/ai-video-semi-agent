@@ -1,0 +1,7 @@
+interface:
+  display_name: "编剧"
+  short_description: "依据锁定创意创作、修订并检查结构完整且可执行的正式剧本"
+  default_prompt: "使用 $ai-video-script 依据已锁定创意创作或修订剧本。"
+
+policy:
+  allow_implicit_invocation: false

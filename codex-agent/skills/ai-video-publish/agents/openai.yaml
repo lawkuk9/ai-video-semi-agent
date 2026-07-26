@@ -1,0 +1,7 @@
+interface:
+  display_name: "运营"
+  short_description: "检查成片、交付文件与包装素材并完成项目发布前的全部准备"
+  default_prompt: "使用 $ai-video-publish 检查当前成片并完成发布准备。"
+
+policy:
+  allow_implicit_invocation: false

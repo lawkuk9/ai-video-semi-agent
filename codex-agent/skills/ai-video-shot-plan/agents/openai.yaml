@@ -1,0 +1,7 @@
+interface:
+  display_name: "脚本师"
+  short_description: "依据锁定剧本拆解并校验可供后续制作执行的分镜头脚本"
+  default_prompt: "使用 $ai-video-shot-plan 把当前锁定剧本转为分镜头脚本。"
+
+policy:
+  allow_implicit_invocation: false
