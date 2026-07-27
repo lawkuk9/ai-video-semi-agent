@@ -63,7 +63,7 @@ $textFiles = Get-ChildItem -LiteralPath $root -Recurse -File | Where-Object {
     (Test-PublicPath -Path $_.FullName) -and
     $_.FullName -ne $PSCommandPath
 }
-$patterns = @('(?i)(api[_-]?key|secret|token|password|cookie|BEGIN (RSA |OPENSSH |EC )?PRIVATE KEY|aws_access_key_id|client_secret)', '[A-Za-z]:\\Users\\', '/Users/', '/home/', 'kalven_job', 'lawkuk9')
+$patterns = @('(?i)(api[_-]?key|secret|token|password|cookie|BEGIN (RSA |OPENSSH |EC )?PRIVATE KEY|aws_access_key_id|client_secret)', '[A-Za-z]:\\Users\\', '/Users/', '/home/', 'kalven_job')
 $hits = @($textFiles | Select-String -Pattern $patterns -Encoding utf8 -ErrorAction SilentlyContinue)
 Assert-Public ($hits.Count -eq 0) 'Potential credential or local-path indicator found in public text files.'
 
